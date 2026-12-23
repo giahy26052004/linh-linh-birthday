@@ -2,7 +2,7 @@ import { motion, useMotionValue, useSpring } from 'framer-motion'
 import { lazy, useState, type PointerEvent } from 'react'
 import { confetti } from '../lib/confetti'
 import { isMobile, reducedMotion } from '../lib/env'
-import { chime, setMusic } from '../lib/music'
+import { chime } from '../lib/music'
 import Safe from './Safe'
 
 const HeroScene = lazy(() => import('../three/HeroScene'))
@@ -27,7 +27,6 @@ export default function Hero() {
   const open = () => {
     if (opening) return
     setOpening(true)
-    void setMusic(true) // mở thiệp là thao tác của khách nên trình duyệt cho phát
     chime()
     confetti(innerWidth / 2, innerHeight * 0.68, 120)
     setTimeout(

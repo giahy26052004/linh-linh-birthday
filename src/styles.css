@@ -29,8 +29,6 @@ h1,h2,h3{font-weight:400}
 .btn:active{translate:0}
 .btn.gold{border-color:transparent;color:#fff;background:linear-gradient(110deg,#a9475e,#c56a7c 45%,#b98f48);box-shadow:0 14px 30px -16px rgba(150,60,80,.8),inset 0 1px 0 rgba(255,255,255,.45)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.music{position:fixed;z-index:20;top:max(14px,env(safe-area-inset-top));right:14px;display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:99px;
-  border:1px solid rgba(185,143,72,.5);background:rgba(255,250,247,.72);backdrop-filter:blur(10px);color:var(--rose);font:400 .8rem "Be Vietnam Pro",sans-serif;cursor:pointer}
 
 /* hero */
 .hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:72px 16px 36px;perspective:1300px;
@@ -146,8 +144,6 @@ footer .script{font-size:2.3rem;color:var(--rose)}
   .clock{grid-template-columns:1fr 1fr;max-width:360px}
   .flip{--h:96px;font-size:3.8rem}
   .when{grid-template-columns:1fr}
-  .music span{display:none}
-  .music{width:44px;justify-content:center;padding:0}
   .dust i:nth-child(2n){display:none}
   .balloons i:nth-child(n+3){display:none}
   .balloons i{width:34px}

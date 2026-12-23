@@ -3,8 +3,8 @@ export const START = Date.parse('2026-12-26T18:00:00+07:00')
 export const END = Date.parse('2026-12-26T23:00:00+07:00')
 
 const PLACE = 'Già Làng, Đường Ngô Quyền nối dài, Khu phố 3, Phường Phú Tân, Bến Tre, Việt Nam'
-// Ghim "Quán Gia Hân" (799C+3FJ, Phú Tân): tìm theo địa chỉ chữ thì Google Maps ra sai chỗ.
-export const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=10.2679701,106.3707923'
+// Link ghim do chủ tiệc gửi.
+export const MAPS_URL = 'https://maps.app.goo.gl/cR5p6CNgbUchQQBNA'
 export const CALENDAR_URL =
   'https://calendar.google.com/calendar/render?action=TEMPLATE' +
   `&text=${encodeURIComponent('Sinh nhật Linh Linh')}` +

@@ -77,6 +77,9 @@ h1 span{display:inline-block;padding:0 .12em;background:linear-gradient(105deg,#
 .venue{width:min(230px,70%);color:var(--gold);margin-bottom:14px}
 .place{font:600 2.6rem/1.35 var(--serif);color:var(--rose)}
 .where .btn{margin-top:20px}
+.alias{font:italic 500 1.25rem var(--serif);color:var(--rose);margin-bottom:6px}
+.map{display:block;max-width:620px;margin:22px auto 0;color:var(--muted);text-decoration:none;font-size:.8rem}
+.map img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--champagne);box-shadow:var(--shadow);margin-bottom:10px}
 .guide{max-width:420px;margin:24px auto 0;padding:20px 18px;border:1px dashed var(--gold);border-radius:20px;background:rgba(253,240,238,.7);text-align:left}
 .guide h4{font:600 1.35rem/1.4 var(--serif);color:var(--rose);text-align:center;margin-bottom:12px}
 .guide ol{list-style:none;counter-reset:step;display:grid;gap:12px}

@@ -57,15 +57,20 @@ export default function Details() {
             <Venue />
             <h3 className="eyebrow">ĐỊA ĐIỂM</h3>
             <p className="place">Già Làng</p>
+            <p className="alias">(Gia Hân)</p>
             <p>Đường Ngô Quyền nối dài, Khu phố 3<br />Phường Phú Tân, Bến Tre</p>
             <div className="guide">
               <h4>Chỉ lối để không bị lạc</h4>
               <ol>
-                <li><span>Đi từ hướng <b>đại lộ Đồng Khởi</b> vào</span></li>
-                <li><span>Đến quán <b>cà phê Làng Văn</b> thì <b>rẽ phải</b></span></li>
-                <li><span>Đi vào đường Ngô Quyền nối dài là tới <b>Già Làng</b></span></li>
+                <li><span>Đi trên <b>Đại lộ Đồng Khởi</b></span></li>
+                <li><span>Rẽ vào <b>cà phê Làng Văn Rẻ</b></span></li>
+                <li><span>Đi thẳng khoảng 300 m là đến <b>Già Làng (Gia Hân)</b></span></li>
               </ol>
             </div>
+            <a className="map" href="./duong-di.jpg" target="_blank" rel="noopener">
+              <img src="./duong-di.jpg" width="1218" height="1095" loading="lazy" alt="Bản đồ đường đến Già Làng: từ Đại lộ Đồng Khởi, rẽ vào cà phê Làng Văn Rẻ rồi đi thẳng" />
+              <span>Chạm vào bản đồ để phóng to</span>
+            </a>
             <a className="btn gold" href={MAPS_URL} target="_blank" rel="noopener noreferrer"><MapPin size={17} /> XEM ĐƯỜNG ĐI</a>
           </Reveal>
 

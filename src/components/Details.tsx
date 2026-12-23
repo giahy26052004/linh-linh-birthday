@@ -57,7 +57,15 @@ export default function Details() {
             <Venue />
             <h3 className="eyebrow">ĐỊA ĐIỂM</h3>
             <p className="place">Già Làng</p>
-            <p>Đường 8, Chợ Chùa<br />Phú Tân, Bến Tre</p>
+            <p>Đường Ngô Quyền nối dài, Khu phố 3<br />Phường Phú Tân, Bến Tre</p>
+            <div className="guide">
+              <h4>Chỉ lối để không bị lạc</h4>
+              <ol>
+                <li><span>Đi từ hướng <b>đại lộ Đồng Khởi</b> vào</span></li>
+                <li><span>Đến quán <b>cà phê Làng Văn</b> thì <b>rẽ phải</b></span></li>
+                <li><span>Đi vào đường Ngô Quyền nối dài là tới <b>Già Làng</b></span></li>
+              </ol>
+            </div>
             <a className="btn gold" href={MAPS_URL} target="_blank" rel="noopener noreferrer"><MapPin size={17} /> XEM ĐƯỜNG ĐI</a>
           </Reveal>
 

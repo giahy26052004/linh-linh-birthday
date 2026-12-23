@@ -62,13 +62,14 @@ export default function Details() {
             <div className="guide">
               <h4>Chỉ lối để không bị lạc</h4>
               <ol>
-                <li><span>Đi trên <b>Đại lộ Đồng Khởi</b></span></li>
-                <li><span>Rẽ vào <b>cà phê Làng Văn Rẻ</b></span></li>
-                <li><span>Đi thẳng khoảng 300 m là đến <b>Già Làng (Gia Hân)</b></span></li>
+                <li><span>Đi theo <b>Đại lộ Đồng Khởi</b></span></li>
+                <li><span><b>Rẽ phải</b> vào đường kết nối</span></li>
+                <li><span>Đi thẳng đến <b>Cafe Làng Văn – Vườn Đá</b></span></li>
+                <li><span>Từ đây, rẽ vào đường bên trong đến <b>Già Làng (Gia Hân)</b></span></li>
               </ol>
             </div>
-            <a className="map" href="./duong-di.jpg" target="_blank" rel="noopener">
-              <img src="./duong-di.jpg" width="1218" height="1095" loading="lazy" alt="Bản đồ đường đến Già Làng: từ Đại lộ Đồng Khởi, rẽ vào cà phê Làng Văn Rẻ rồi đi thẳng" />
+            <a className="map" href="./ban-do.jpg" target="_blank" rel="noopener">
+              <img src="./ban-do.jpg" width="1199" height="1185" loading="lazy" alt="Bản đồ đường đến Già Làng: từ Đại lộ Đồng Khởi rẽ phải vào đường kết nối, đi thẳng đến cafe Làng Văn – Vườn Đá rồi rẽ vào đường bên trong" />
               <span>Chạm vào bản đồ để phóng to</span>
             </a>
             <a className="btn gold" href={MAPS_URL} target="_blank" rel="noopener noreferrer"><MapPin size={17} /> XEM ĐƯỜNG ĐI</a>
